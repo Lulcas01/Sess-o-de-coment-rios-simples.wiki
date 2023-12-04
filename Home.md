@@ -176,9 +176,18 @@ Não houve nesse projeto
 
 
 ## 5.3 Risk Management
-
-
-
+  | # Risks Identified | # Risks Mitigated
+-- | -- | --
+Abandono do projeto por parte de membros da equipe | Risco não ocorreu | Risco não ocorreu
+Mudanças no escopo | A equipe de PSW resolveu não adotar redux na sua aplicação | Resolvido pelo grupo de PSW
+Orçamento mal calculado | Durante o plano de custos, não foi contemplado todo o escopo presente no projeto | Foi necessário revisão durante o monitoramento com o cálculo de alguns custos
+Não conseguir resolver um bug encontrado no sistema | Risco não ocorreu | Risco não ocorreu
+Ruídos ou Falta de comunicação entre membros da equipe | Risco não ocorreu | Risco não ocorreu
+Pouca experiência com tecnologias de desenvolvimento de software | Risco não ocorreu | Risco não ocorreu
+Pouco tempo para implementação | Risco não ocorreu | Risco não ocorreu
+Pouco conhecimento das tecnologias de desenvolvimento de software | Risco não ocorreu | Risco não ocorreu
+Falta de equipamento para a realização do projeto | Risco não ocorreu | Risco não ocorreu
+Mudanças no cronograma | Com a retirada do redux, houve uma alteração no cronograma | Os desenvolvedores utilizaram das horas que foram previstas para a implementação do redux para adiantar outras tarefas
 ## 5.4 Lessons Learned
 ### Forneça comentários, notas, ideias, sugestões ou pensamentos diversos sobre o projeto, estágio do projeto, marcos importantes ou lições aprendidas:
 O projeto correu bem, não houveram problemas entre os membros. A parte organizacional funcionou bem e grande parte das coisas planejadas foram cumpridas. Uma lição importante para o grupo de gestores foi que na parte de comunicação poderia ter sido mais eficiente, já que parte das reuniões não conseguiram ser concluídas da forma esperada por conflitos de horário e reuniões desnecessárias, parte disso poderia ter sido evitada apenas se planejando de maneira mais eficiente.
