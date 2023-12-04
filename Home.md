@@ -189,6 +189,19 @@ Pouco conhecimento das tecnologias de desenvolvimento de software | Risco não o
 Falta de equipamento para a realização do projeto | Risco não ocorreu | Risco não ocorreu
 Mudanças no cronograma | Com a retirada do redux, houve uma alteração no cronograma | Os desenvolvedores utilizaram das horas que foram previstas para a implementação do redux para adiantar outras tarefas
 ## 5.4 Lessons Learned
+Assunto | Lições de Sucesso | Lições de Malsucedidas
+-- | -- | --
+Integração | Nenhuma | Se organizar melhor na realização das tarefas propostas, como por exemplo priorizar as tarefas mais importantes e dividir melhor o trabalho realizado
+Escopo | Nenhuma | Foram realizadas alterações no escopo do projeto, o que era necessário ter um requisição formal para a retirada e alteração de algumas partes
+Cronograma | Seguir o cronograma é fundamental para que o trabalho seja executado de forma correta respeitando os limites de tempo impostos | Nenhuma
+Custos | Para estabelecer os custos de cada atividade de maneira precisa, é fundamental utilizar métricas apropriadas que considerem fatores como recursos humanos, tempo, materiais e possíveis riscos associados. | Algumas atividades estavam sendo estipuladas muito baratas por mal cálculo, o que não estipulava o valor real do projeto, poderia ser realizado uma revisão detalhada dos requisitos do projeto para garantir que todas as atividades necessárias estejam identificadas. Além de aperfeiçoar as estimativas de tempo e recursos necessários para cada atividade. Isso pode envolver consultas com especialistas, análise de projetos similares e consideração de fatores imprevistos.
+Qualidade | Nenhuma | Poderiam ter sido implementados testes automatizados para economizar tempo procurando falhas.
+Recursos | Nenhuma | Nenhuma
+Comunicações | Aprendemos como a comunicação objetiva e clara ajuda na manutenção do trabalho e auxilia a economizar tempo e minimizar erros durante o processo | Algumas reuniões  previstas não conseguiram ser realizadas por conflito de horário e apenas o chat foi utilizado.Sendo assim,  a equipe aprendeu que reuniões desnecessárias não precisam entrar no planejamento de comunicações
+Riscos | Nenhuma | Avaliar melhor como os riscos podem afetar o planejamento do cronograma de um projeto baseado no quão crítico é esse risco
+Aquisições | Nenhuma | Nenhuma
+Partes Interessadas | A importância do relacionamento e cooperação nas iniciativas cooperativas pois promove um ambiente para o desenvolvimento conjunto e o alcance das metas compartilhadas. | Nenhuma
+
 ### Forneça comentários, notas, ideias, sugestões ou pensamentos diversos sobre o projeto, estágio do projeto, marcos importantes ou lições aprendidas:
 O projeto correu bem, não houveram problemas entre os membros. A parte organizacional funcionou bem e grande parte das coisas planejadas foram cumpridas. Uma lição importante para o grupo de gestores foi que na parte de comunicação poderia ter sido mais eficiente, já que parte das reuniões não conseguiram ser concluídas da forma esperada por conflitos de horário e reuniões desnecessárias, parte disso poderia ter sido evitada apenas se planejando de maneira mais eficiente.
 
