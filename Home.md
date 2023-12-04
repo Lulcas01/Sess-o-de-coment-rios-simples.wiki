@@ -1,6 +1,3 @@
-
-### Documentação do Encerramento do Projeto https://docs.google.com/document/d/1ZfeWD-V29fJWQNzoC7QcL55f68I6CAp6LRqZIObCx48/edit#heading=h.gjdgxs
-
 # Relatório de conclusão do projeto
 # Easy cook
 ## 1. Project Information
